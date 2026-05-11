@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.luxdore.dz",
-      "sha256_cert_fingerprints": ["A4:0C:1D:6B:0B:C3:2F:E9:C0:4F:C2:73:16:F3:D2:E5:AF:E9:35:07:61:F6:E3:41:66:86:18:4C:CD:F5:66:3B"]
+      "sha256_cert_fingerprints": ["E8:A3:2C:0D:BA:59:C3:B0:A1:60:B9:FC:25:E1:68:F3:3E:B6:2C:4F:C1:AA:C1:05:38:22:02:9D:C7:61:D1:25"]
     }
   },
   {
@@ -12,7 +12,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.gold_seller.dz",  
-      "sha256_cert_fingerprints": ["A4:0C:1D:6B:0B:C3:2F:E9:C0:4F:C2:73:16:F3:D2:E5:AF:E9:35:07:61:F6:E3:41:66:86:18:4C:CD:F5:66:3B"]
+      "sha256_cert_fingerprints": ["A5:35:9D:21:C8:F8:1D:F7:BB:DA:F2:4E:37:3F:9F:53:0B:5C:76:23:EF:0B:7D:20:72:A1:A8:A0:64:47:9D:7B"]
     }
   }
 ]
