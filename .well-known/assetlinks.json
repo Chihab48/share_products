@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.example.lux_dore",
+      "package_name": "com.luxdore.dz",
       "sha256_cert_fingerprints": ["A4:0C:1D:6B:0B:C3:2F:E9:C0:4F:C2:73:16:F3:D2:E5:AF:E9:35:07:61:F6:E3:41:66:86:18:4C:CD:F5:66:3B"]
     }
   },
@@ -11,7 +11,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.example.gold_seller",  
+      "package_name": "com.gold_seller.dz",  
       "sha256_cert_fingerprints": ["A4:0C:1D:6B:0B:C3:2F:E9:C0:4F:C2:73:16:F3:D2:E5:AF:E9:35:07:61:F6:E3:41:66:86:18:4C:CD:F5:66:3B"]
     }
   }
